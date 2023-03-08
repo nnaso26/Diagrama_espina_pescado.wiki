@@ -1,1 +1,1 @@
-https://i.postimg.cc/bNqfR8tD/alta-fidelidad.png
+https://postimg.cc/Bt7zqrN4
